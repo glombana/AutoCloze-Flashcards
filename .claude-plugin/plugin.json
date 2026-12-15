@@ -7,8 +7,8 @@
     "name": "Greg Lombana",
     "url": "https://github.com/glombana"
   },
-  "homepage": "https://github.com/glombana/autocloze-flashcards",
-  "repository": "https://github.com/glombana/autocloze-flashcards",
+  "homepage": "https://github.com/glombana/AutoCloze-Flashcards",
+  "repository": "https://github.com/glombana/AutoCloze-Flashcards",
   "license": "MIT",
   "keywords": [
     "anki",
@@ -19,7 +19,7 @@
     "study",
     "medical-education"
   ],
-  "documentationUrl": "https://github.com/glombana/autocloze-flashcards#readme",
-  "supportUrl": "https://github.com/glombana/autocloze-flashcards/issues",
-  "privacyPolicyUrl": "https://github.com/glombana/autocloze-flashcards/blob/main/PRIVACY.md"
+  "documentationUrl": "https://github.com/glombana/AutoCloze-Flashcards#readme",
+  "supportUrl": "https://github.com/glombana/AutoCloze-Flashcards/issues",
+  "privacyPolicyUrl": "https://github.com/glombana/AutoCloze-Flashcards/blob/main/PRIVACY.md"
 }
