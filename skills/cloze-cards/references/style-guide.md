@@ -9,6 +9,9 @@ Fewer words is better. Compression decides how a fact is worded, never whether i
 Compression moves, in order:
 
 1. Collapse `X of the Y` into an adjectival compound: "The head of the pancreas" becomes "The pancreatic head".
+   Stop at 2 or 3 words: a stack of 4 or more nouns and modifiers reads as broken English, so
+   break it back up with a preposition ("Postoperative day 3 anastomotic leak risk" becomes
+   "The risk of anastomotic leak on postoperative day 3").
 2. Delete every word that is not load-bearing, articles first.
 3. Pluralize the subject so the leading article vanishes. Agree the verb, and pluralize the
    complement if it carries its own article. Mass nouns and adjectival subjects stay singular
@@ -64,6 +67,15 @@ add back the minimum context. "Stump pressure" was too short; "stump pressure du
 - `most commonly` when the fact is a modal association rather than an absolute.
 - A bare percentage needs its referent: `in {{c2::80}}% of cases`. `is X% of` becomes `accounts for X% of`.
 - Sex answers are `males` and `females`, hint `sex?`.
+- The patient, clinician, or test acts; a disease or finding never does. Not "Perforations get
+  surgery" or "Ulcers need PPIs", but "Perforations are treated with surgery". Treatment is
+  passive: `X is treated with Y`. Avoid `get` and `need` as management verbs.
+- No imperative openings ("Start steroids before biopsy"); give the card a subject
+  ("Steroids start before biopsy").
+- Hedge with `can` or `may` only where the fact is genuinely a possibility; a fixed rule stays plain.
+- `rule out` is the verb; `rule-out` is the noun or adjective.
+- Use `~`, not "about" or "approximately"; closed prefixes (`postoperative`, `nonoperative`,
+  `intraabdominal`); no semicolons and no arrows inside a sentence.
 
 ### Coverage
 
@@ -110,6 +122,16 @@ The <b>3</b> {{c1::<b>esophageal adenocarcinoma</b>::2 words}} risk factors:<br>
   number, a parameter), not paraphrases. Turn negatives into the positive fact. If you cannot
   say what the card tests, rewrite it.
 
+### Rewriting an existing card
+
+- Keep every cloze number. Never drop one, renumber, or add a cloze group the card did not have.
+- Keep clozes in reading order: never move a later cloze ahead of `c1`. When the sentence needs
+  a direction word in front, colour that word in the stem instead of moving a cloze.
+- Never move a cloze onto different content, and never add a count ("The 4 ...") the card did not state.
+- Keep media, images, mnemonics, and colouring as they are.
+- Where a fact has a real direction (higher or lower, present or absent), prefer a binary cloze
+  with a polarity hint that names the lower pole first.
+
 ## 6. Hints
 
 Decision tree:
@@ -121,6 +143,9 @@ Decision tree:
 4. Parallel answers of one obvious category: that category hint on each, even when multi-word.
 5. Two or more words otherwise: `N words`.
 6. Count not enough: a compound hint, `2-word diagnosis?`.
+
+Prefer a typed hint (`drug?`, `nerve?`, `test?`) over a bare count whenever the category is not
+already in the stem; a multi-word answer always carries some hint.
 
 Word count: split on hyphens ("Roux-en-Y" is 3) and slashes, exclude parentheticals entirely,
 count function words, count acronyms as one. Recompute after pluralizing an answer.

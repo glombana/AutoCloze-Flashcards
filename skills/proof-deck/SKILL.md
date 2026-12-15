@@ -60,6 +60,10 @@ Read cards deck by deck and rewrite the ones that fail these tests:
 - **Same fact twice:** rewrite the duplicate into a neighbouring fact from the source instead
   of deleting it.
 
+- **Wrong facts get fixed, not asked about.** When a card disagrees with the standard
+  references at the learner's level, or with a sibling card, correct it in the same pass and log
+  the change. Only a genuinely unsettled controversy goes back to the user, on a short list.
+
 Go back to the user's source material for the real question; do not invent facts. Write the
 rewrites as `updates.json` rows, `{"noteId", "field", "old", "new"}`, validate the new text,
 and push with `push_fields.py`. New cards for gaps go through the `cloze-cards` skill.
