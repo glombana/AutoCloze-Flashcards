@@ -90,10 +90,8 @@ every table row.
 
 For triads, criteria, indications, and named sets of 3 or more:
 
-```
-The <b>4</b> {{c1::<b>rotator cuff muscles</b>::3 words}}:<br><br>{{c2::Supraspinatus}}<br>{{c2::Infraspinatus}}<br>{{c3::Teres minor::2 words}}<br>{{c3::Subscapularis}}
-The <b>3</b> {{c1::<b>esophageal adenocarcinoma</b>::2 words}} risk factors:<br><br>{{c2::GERD::risk factor?}}<br>{{c2::Obesity::risk factor?}}<br>{{c2::Barrett esophagus::2 words}}
-```
+- `The <b>4</b> {{c1::<b>rotator cuff muscles</b>::3 words}}:<br><br>{{c2::Supraspinatus}}<br>{{c2::Infraspinatus}}<br>{{c3::Teres minor::2 words}}<br>{{c3::Subscapularis}}`
+- `The <b>3</b> {{c1::<b>esophageal adenocarcinoma</b>::2 words}} risk factors:<br><br>{{c2::GERD::risk factor?}}<br>{{c2::Obesity::risk factor?}}<br>{{c2::Barrett esophagus::2 words}}`
 
 - State the count in the stem. Bold the count and the category noun phrase as one run; when
   the category is itself the cloze, the number alone is bold.

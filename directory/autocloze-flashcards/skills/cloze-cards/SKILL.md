@@ -109,20 +109,16 @@ wins, as long as the card still has exactly one defensible answer.
 
 ## Drafting markers
 
-```
-*text*                 bold
-{c1::answer}           cloze, answer bolded
-{c1::answer::hint}     cloze with hint
-{c1g::is::is/is not?}  green answer        {c1r::is not::is/is not?}  red answer
-{c1n::answer}          cloze NOT bolded (counted-list items)
-{g}*>*{/g}  {r}*<*{/r} coloured, bold operator in the stem
-```
+- `*text*` bold
+- `{c1::answer}` cloze, answer bolded
+- `{c1::answer::hint}` cloze with hint
+- `{c1g::is::is/is not?}` green answer; `{c1r::is not::is/is not?}` red answer
+- `{c1n::answer}` cloze NOT bolded (counted-list items)
+- `{g}*>*{/g}` and `{r}*<*{/r}` coloured, bold operator in the stem
 
-```
-{c1::Toupet} *fundoplications* are {c2::partial::partial/complete?} wraps placed {c3::posteriorly::anteriorly/posteriorly?}
-*Ejection fraction* {r}*<*{/r}*40%* defines {c1::HFrEF}, treated with a(n) {c2::SGLT2 inhibitor::2 words}
-The *4* {c1::rotator cuff muscles::3 words}:<br><br>{c2n::Supraspinatus}<br>{c2n::Infraspinatus}<br>{c3n::Teres minor}<br>{c3n::Subscapularis}
-```
+- `{c1::Toupet} *fundoplications* are {c2::partial::partial/complete?} wraps placed {c3::posteriorly::anteriorly/posteriorly?}`
+- `*Ejection fraction* {r}*<*{/r}*40%* defines {c1::HFrEF}, treated with a(n) {c2::SGLT2 inhibitor::2 words}`
+- `The *4* {c1::rotator cuff muscles::3 words}:<br><br>{c2n::Supraspinatus}<br>{c2n::Infraspinatus}<br>{c3n::Teres minor}<br>{c3n::Subscapularis}`
 
 ## Working with the user
 
