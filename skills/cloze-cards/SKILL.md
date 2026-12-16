@@ -114,20 +114,16 @@ wins, as long as the card still has exactly one defensible answer.
 
 ## Drafting markers
 
-```
-*text*                 bold
-{c1::answer}           cloze, answer bolded
-{c1::answer::hint}     cloze with hint
-{c1g::is::is/is not?}  green answer        {c1r::is not::is/is not?}  red answer
-{c1n::answer}          cloze NOT bolded (counted-list items)
-[g]*>*[/g]  [r]*<*[/r] coloured, bold operator in the stem
-```
+- `*text*` bold
+- `{c1::answer}` cloze, answer bolded
+- `{c1::answer::hint}` cloze with hint
+- `{c1g::is::is/is not?}` green answer; `{c1r::is not::is/is not?}` red answer
+- `{c1n::answer}` cloze NOT bolded (counted-list items)
+- `[g]*>*[/g]` and `[r]*<*[/r]` coloured, bold operator in the stem
 
-```
-{c1::Toupet} *fundoplications* wrap {c2::270}*°* {c3::posteriorly::anteriorly/posteriorly?}
-*Melanoma* [r]*<*[/r]{c1::1}* mm* deep is resected with a(n) {c2::1}* cm* *margin*
-The *4* {c1::fat-soluble vitamins::3 words}:<br><br>Vitamin {c2n::A}<br>Vitamin {c2n::D}<br>Vitamin {c3n::E}<br>Vitamin {c3n::K}
-```
+- `{c1::Toupet} *fundoplications* wrap {c2::270}*°* {c3::posteriorly::anteriorly/posteriorly?}`
+- `*Melanoma* [r]*<*[/r]{c1::1}* mm* deep is resected with a(n) {c2::1}* cm* *margin*`
+- `The *4* {c1::fat-soluble vitamins::3 words}:<br><br>Vitamin {c2n::A}<br>Vitamin {c2n::D}<br>Vitamin {c3n::E}<br>Vitamin {c3n::K}`
 
 ## Working with the user
 
