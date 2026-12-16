@@ -145,6 +145,14 @@ Decision tree:
 Prefer a typed hint (`drug?`, `nerve?`, `test?`) over a bare count whenever the category is not
 already in the stem; a multi-word answer always carries some hint.
 
+- **Negated facts get a binary verb cloze.** Cloze the whole verb phrase with an affirmative-first polarity
+  hint: `{{c1::are not::are/are not?}}`, `is/is not?`, `do/do not?`, `should/should not?`. Never cloze a bare
+  `not` and never use a `not/X?` hint.
+- **A statistic card clozes only the number.** When the card states a %, rate, risk or timing about
+  its subject, leave the subject as plain bold text and cloze only the number. A word-count subject cloze
+  beside a number cloze is unanswerable. Keep the subject cloze only when the number uniquely identifies it
+  (a majority share, a definition or threshold, a grade cutoff). Renumber the remaining clozes from c1.
+
 Word count: split on hyphens ("Roux-en-Y" is 3) and slashes, exclude parentheticals entirely,
 count function words, count acronyms as one. Recompute after pluralizing an answer.
 

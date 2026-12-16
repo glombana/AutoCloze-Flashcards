@@ -16,7 +16,7 @@ def _plugin_version():
         with open(path) as f:
             return json.load(f)["version"]
     except Exception:
-        return "0.1.11"
+        return "0.1.12"
 
 
 VERSION = _plugin_version()
